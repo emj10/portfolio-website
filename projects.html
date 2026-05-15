@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            Emna
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About me</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contact</a>  
+        </div>
+    </nav>
+
+<!-- Collapsible Project Sidebar -->
+<div class="project-sidebar" id="projectSidebar">
+    <!-- The purple tab you click -->
+    <div class="sidebar-handle" id="sidebarHandle">
+        <div class="handle-icon">📋</div>
+        <div class="handle-text">MENU</div>
+    </div>
+    
+    <!-- The menu panel -->
+    <div class="sidebar-content">
+        <div class="sidebar-title">PROJECTS</div>
+        <div class="sidebar-links">
+            <a href="#usv" class="project-nav-link" data-project="usv">
+                <span class="nav-num">01</span>
+                <span class="nav-name">USV System</span>
+            </a>
+            <a href="#plc" class="project-nav-link" data-project="plc">
+                <span class="nav-num">02</span>
+                <span class="nav-name">Plating Machine</span>
+            </a>
+            <a href="#iot" class="project-nav-link" data-project="iot">
+                <span class="nav-num">03</span>
+                <span class="nav-name">Water Supply</span>
+            </a>
+            <a href="#pcb" class="project-nav-link" data-project="pcb">
+                <span class="nav-num">04</span>
+                <span class="nav-name">BMS Prototype</span>
+            </a>
+            <a href="#app" class="project-nav-link" data-project="app">
+                <span class="nav-num">05</span>
+                <span class="nav-name">Waste Management</span>
+            </a>
+            <a href="#vfd" class="project-nav-link" data-project="vfd">
+                <span class="nav-num">06</span>
+                <span class="nav-name">VFD Optimization</span>
+            </a>
+        </div>
+        <div class="sidebar-close">
+            <button class="close-btn" id="closeSidebar">✕ Close</button>
+        </div>
+    </div>
+</div>
+
+    <!-- ==================== USV PROJECT ==================== -->
+    <section class="project-details" id="usv">
+        <div class="project-hero">
+            <h1>Real-Time Monitoring & Reporting System for a Marine Drone (USV)</h1>
+            <p class="date">01/02/2025 - 30/06/2025</p>
+        </div>
+
+        <div class="project-overr">
+            <!-- Project Context -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>Project Context</h2>
+                    <p>This project focused on building a real-time monitoring and reporting system for an Unmanned Surface Vehicle (USV), enabling remote supervision of autonomous marine operations through cloud-based telemetry and live system visualization.</p>
+                    <p>The objective was to create a scalable software architecture capable of collecting, transmitting, and displaying navigation and system data in real time while maintaining stable communication between all simulation and monitoring modules.</p>
+                </div>
+                <div class="project-image">
+                    <a href="media/usv.jpg" target="_blank">
+                        <img src="media/usv.jpg" alt="USV system overview">
+                    </a>
+                    <p class="caption">Overall USV supervision architecture and telemetry workflow</p>
+                </div>
+            </div>
+
+            <!-- Simulation Environment -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>Simulation Environment</h2>
+                    <p>A complete simulation environment was developed using Webots to model the USV behavior and environmental interactions. The simulation was integrated with PX4 autopilot to emulate autonomous navigation and generate realistic telemetry data.</p>
+                    <p>I configured and connected the different software components required for the simulation stack, including PX4 communication, vehicle synchronization, and real-time telemetry exchange between systems.</p>
+                </div>
+                <div class="project-image">
+                    <a href="media/webots.png" target="_blank">
+                        <img src="media/webots.png" alt="Webots PX4 simulation">
+                    </a>
+                    <p class="caption">Webots simulation environment integrated with PX4 autopilot</p>
+                </div>
+            </div>
+
+            <!-- My Contribution - Full Width -->
+            <div class="full-width-card">
+                <h2>My Contribution</h2>
+                <div class="full-width-content">
+                    <div class="contribution-text">
+                        <p>I designed and implemented the full software pipeline of the project, including simulation setup, PX4 integration, telemetry generation, cloud communication, and debugging of synchronization issues between modules.</p>
+                        <p>One of the most challenging aspects was stabilizing communication between Webots and PX4 while ensuring telemetry was transmitted correctly and consistently. I worked extensively on debugging timing issues, validating data flow, and maintaining reliable real-time reporting across the system.</p>
+                    </div>
+                    <div class="image-grid-large">
+                        <div class="grid-item">
+                            <a href="media/simulation-setup.png" target="_blank">
+                                <img src="media/simulation-setup.png" alt="Webots simulation setup">
+                            </a>
+                            <p class="grid-caption">Webots simulation environment</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/px4.png" target="_blank">
+                                <img src="media/px4.png" alt="PX4 autopilot configuration">
+                            </a>
+                            <p class="grid-caption">PX4 autopilot integration</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/sensor_data.jpg" target="_blank">
+                                <img src="media/sensor_data.jpg" alt="Sending sensor data">
+                            </a>
+                            <p class="grid-caption">Transmitting sensor data</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/gps_data.jpg" target="_blank">
+                                <img src="media/gps_data.jpg" alt="GPS data handling">
+                            </a>
+                            <p class="grid-caption">Transmitting GPS data</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/app5.jpg" target="_blank">
+                                <img src="media/app5.jpg" alt="Cloud monitoring dashboard">
+                            </a>
+                            <p class="grid-caption">Telemetry monitoring dashboard</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- System Integration -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>System Integration & Data Pipeline</h2>
+                    <p>A complete telemetry pipeline was implemented to transmit navigation and system data from the simulated USV toward external monitoring systems and cloud services.</p>
+                    <p>The architecture was designed to remain scalable and modular, allowing future integration with physical embedded hardware and real onboard sensors with minimal changes to the software structure.</p>
+                </div>
+                <div class="project-image">
+                    <a href="media/pipeline.png" target="_blank">
+                        <img src="media/pipeline.png" alt="System integration architecture">
+                    </a>
+                    <p class="caption">Real-time data flow and modular supervision architecture</p>
+                </div>
+            </div>
+
+            <!-- Outcome - Full Width with Videos -->
+            <div class="full-width-card">
+                <h2>Outcome</h2>
+                <div class="full-width-content">
+                    <div class="contribution-text">
+                        <p>The final system successfully enabled real-time monitoring of the simulated USV, including telemetry visualization, remote supervision, and stable communication between all major software components.</p>
+                        <p>The project established a strong foundation for future deployment on real hardware and demonstrated the feasibility of scalable cloud-connected supervision systems for autonomous marine vehicles.</p>
+                    </div>
+                    <div class="project-video-gallery">
+                        <div class="video-card">
+                            <video class="demo-video" controls preload="metadata">
+                                <source src="media/simulation.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="video-caption">📡 Successful GPS data transmission and real-time telemetry streaming</p>
+                        </div>
+                        <div class="video-card">
+                            <video class="demo-video" controls preload="metadata">
+                                <source src="media/simulation_2.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="video-caption">🚁 Controlling Webots simulation through PX4 autopilot integration</p>
+                        </div>
+                        <div class="video-card">
+                            <video class="demo-video" controls preload="metadata">
+                                <source src="media/app_vid.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="video-caption">📱 Mobile application live interface and real-time monitoring in action</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- App Gallery -->
+            <div class="project-card">
+                <h2>Mobile Application Interface</h2>
+                <div class="phone-gallery">
+                    <div class="phone-frame">
+                        <a href="media/app1.jpg" target="_blank"><img src="media/app1.jpg" alt="signup screen"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app2.jpg" target="_blank"><img src="media/app2.jpg" alt="login screen"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app3.jpg" target="_blank"><img src="media/app3.jpg" alt="profile screen"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app4.jpg" target="_blank"><img src="media/app4.jpg" alt="user id interface"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app5.jpg" target="_blank"><img src="media/app5.jpg" alt="dashboard screen"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app6.jpg" target="_blank"><img src="media/app6.jpg" alt="notification log"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app7.jpg" target="_blank"><img src="media/app7.jpg" alt="data log"></a>
+                    </div>
+                    <div class="phone-frame">
+                        <a href="media/app8.jpg" target="_blank"><img src="media/app8.jpg" alt="alerts screen"></a>
+                    </div>
+                </div>
+                <p class="caption">Mobile monitoring interface developed for telemetry visualization, alert management, and real-time USV supervision.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PLC PROJECT ==================== -->
+    <section class="project-details" id="plc">
+        <div class="project-hero">
+            <h1>Automated Plating Machine Control System</h1>
+            <p class="date">01/02/2025 - 20/05/2025</p>
+        </div>
+
+        <div class="project-overr">
+            <!-- Project Context -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>Project Context</h2>
+                    <p>This project was developed in an industrial production environment where manual plating of premium cardboard boxes caused inconsistencies in quality, pressure, and cycle time, leading to inefficiencies in the production line.</p>
+                </div>
+                <div class="project-image">
+                    <a href="media/manual.jpg" target="_blank">
+                        <img src="media/manual.jpg" alt="Manual plating process">
+                    </a>
+                    <p class="caption">Manual plating process causing quality inconsistencies</p>
+                </div>
+            </div>
+
+            <!-- System Design -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>System Design</h2>
+                    <p>The proposed solution was an automated 5-sided box plating machine integrating pneumatic actuators, stepper motor-driven mechanisms, and a centralized control system. The system supports both automatic and manual operation modes via an operator interface.</p>
+                </div>
+                <div class="project-image">
+                    <div class="image-grid">
+                        <div class="grid-item">
+                            <a href="media/pfe.png" target="_blank"><img src="media/pfe.png" alt="SolidWorks machine rendering"></a>
+                            <p class="grid-caption">Complete machine assembly</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/toprender.png" target="_blank"><img src="media/toprender.png" alt="SolidWorks top rendering"></a>
+                            <p class="grid-caption">Upper part mechanism</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/lowrende.png" target="_blank"><img src="media/lowrende.png" alt="SolidWorks underside rendering"></a>
+                            <p class="grid-caption">Underside mechanism</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Contribution - Full Width -->
+            <div class="full-width-card">
+                <h2>My Contribution</h2>
+                <div class="full-width-content">
+                    <div class="contribution-text">
+                        <p>I contributed to the analysis of the industrial process and the design of the automated mechanism. I developed the complete control logic for coordinating pneumatic actuators and stepper motors, including the implementation in TIA Portal ladder logic.</p>
+                        <p><strong>Step 1 - GRAFCET Design:</strong> First, I designed the automation sequence using GRAFCET methodology, creating Security, Control, and Normal Production GRAFCETs.</p>
+                        <p><strong>Step 2 - TIA Portal Implementation:</strong> Next, I moved on to TIA Portal, setting the system up, entering all the I/O, and creating the logic in accordance with the GRAFCETs created.</p>
+                        <p><strong>Step 3 - HMI Development:</strong> Finally, I created the HMI operator interface for system monitoring and control. I also defined the operational modes (automatic/manual) and cycle sequencing for the plating process.</p>
+                    </div>
+                    
+                    <div class="contribution-section">
+                        <h3>📐 GRAFCET Design</h3>
+                        <div class="image-grid-large">
+                            <div class="grid-item">
+                                <a href="media/grafcet3.jpg" target="_blank"><img src="media/grafcet3.jpg" alt="Security GRAFCET"></a>
+                                <p class="grid-caption">Security GRAFCET</p>
+                            </div>
+                            <div class="grid-item">
+                                <a href="media/grafcet2.png" target="_blank"><img src="media/grafcet2.png" alt="Control GRAFCET"></a>
+                                <p class="grid-caption">Control GRAFCET</p>
+                            </div>
+                            <div class="grid-item">
+                                <a href="media/grafcet1.jpg" target="_blank"><img src="media/grafcet1.jpg" alt="Normal production GRAFCET"></a>
+                                <p class="grid-caption">Normal Production GRAFCET</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contribution-section">
+                        <h3>⚙️ TIA Portal Logic</h3>
+                        <div class="image-grid-large">
+                            <div class="grid-item">
+                                <a href="media/ladder1.png" target="_blank"><img src="media/ladder1.png" alt="TIA Portal setup"></a>
+                                <p class="grid-caption">Project setup</p>
+                            </div>
+                            <div class="grid-item">
+                                <a href="media/ladder2.png" target="_blank"><img src="media/ladder2.png" alt="I/O setup"></a>
+                                <p class="grid-caption">I/O configuration</p>
+                            </div>
+                            <div class="grid-item">
+                                <a href="media/ladder4.png" target="_blank"><img src="media/ladder4.png" alt="Control logic snippet"></a>
+                                <p class="grid-caption">Ladder logic</p>
+                            </div>
+                            <div class="grid-item">
+                                <a href="media/ladder7.png" target="_blank"><img src="media/ladder7.png" alt="Control logic simulation"></a>
+                                <p class="grid-caption">Simulation test</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Outcome with HMI Gallery -->
+            <div class="full-width-card">
+                <h2>Outcome</h2>
+                <div class="full-width-content">
+                    <div class="contribution-text">
+                        <p>The final design reduced manual intervention and improved consistency in the plating process while optimizing production efficiency and reducing operational variability. The system supports both automatic and manual operation modes, with individual control of each motor and cylinder available for maintenance and calibration purposes.</p>
+                    </div>
+                    <div class="hmi-gallery">
+                        <div class="hmi-frame">
+                            <a href="media/hmi.png" target="_blank"><img src="media/hmi.png" alt="default screen"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi9.png" target="_blank"><img src="media/hmi9.png" alt="Welcome screen"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi3.png" target="_blank"><img src="media/hmi3.png" alt="entering manual mode"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi2.png" target="_blank"><img src="media/hmi2.png" alt="manual mode 1st screen"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi1.png" target="_blank"><img src="media/hmi1.png" alt="manual mode 2nd screen"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi8.png" target="_blank"><img src="media/hmi8.png" alt="adding recipes screen"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi5.png" target="_blank"><img src="media/hmi5.png" alt="entering data"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi6.png" target="_blank"><img src="media/hmi6.png" alt="motor positions"></a>
+                        </div>
+                        <div class="hmi-frame">
+                            <a href="media/hmi7.png" target="_blank"><img src="media/hmi7.png" alt="Auto mode"></a>
+                        </div>
+                    </div>
+                    <p class="caption">HMI interface showing manual mode controls, recipe management (new box dimensions trigger automatic motor positioning), and auto mode operation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== IOT PROJECT ==================== -->
+    <section class="project-details" id="iot">
+        <div class="project-hero">
+            <h1>Industrial Water Supply Automation System</h1>
+            <p class="date">01/06/2024 - 01/07/2024</p>
+        </div>
+
+        <div class="project-overr">
+            <!-- Project Context -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>Project Context</h2>
+                    <p>This project focused on designing a remote control and monitoring system for industrial motor pumps using IoT technologies. The goal was to reduce manual intervention and improve operational flexibility in industrial environments where network availability may vary.</p>
+                </div>
+                <div class="project-image">
+                    <a href="media/iot.jpeg" target="_blank">
+                        <img src="media/iot.jpeg" alt="IoT system overview">
+                    </a>
+                    <p class="caption">Complete IoT-based water supply automation system</p>
+                </div>
+            </div>
+
+            <!-- System Design -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>System Design</h2>
+                    <p>The system was built around a hybrid communication architecture combining Wi-Fi (ESP8266) and GSM (SIM800L), allowing users to control pumps either through a mobile application or via SMS commands when internet connectivity is unavailable.</p>
+                </div>
+                <div class="project-image">
+                    <div class="image-grid">
+                        <div class="grid-item">
+                            <a href="media/overview.png" target="_blank">
+                                <img src="media/overview.png" alt="System overview">
+                            </a>
+                            <p class="grid-caption">Complete IoT-based water supply automation system</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Contribution - Full Width -->
+            <div class="full-width-card">
+                <h2>My Contribution</h2>
+                <div class="full-width-content">
+                    <div class="contribution-text">
+                        <p>I developed the mobile application used as the main control interface for sending commands and monitoring system status in real time. I also worked on integrating communication between the app, Firebase database, and embedded modules (ESP8266 and SIM800L).</p>
+                        <p><strong>Data Handling & Cloud Integration:</strong> Firebase was used as a real-time database to store system states and command history. I structured the data flow between the mobile application and embedded system to ensure reliable synchronization and fast response times.</p>
+                        <p><strong>System Integration:</strong> The final system integrates mobile control, cloud storage, and hardware-level actuation through relays. This allows users to remotely activate or deactivate motor pumps with feedback based on real-time system status.</p>
+                    </div>
+                    <div class="image-grid-large">
+                        <div class="grid-item">
+                            <a href="media/schematic.png" target="_blank">
+                                <img src="media/schematic.png" alt="Fritzing electronics schematic">
+                            </a>
+                            <p class="grid-caption">Electronics schematic (Fritzing)</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/winrelais.png" target="_blank">
+                                <img src="media/winrelais.png" alt="Winrelais electrical schematic">
+                            </a>
+                            <p class="grid-caption">Electrical schematic (Winrelais)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Outcome with Video + App Gallery -->
+            <div class="full-width-card">
+                <h2>Outcome</h2>
+                <div class="full-width-content">
+                    <div class="project-video-gallery">
+                        <div class="video-card">
+                            <video class="demo-video" controls preload="metadata">
+                                <source src="media/outcome.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="video-caption">📱 Complete system demonstration - App control & pump response</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h3 style="color: #8c51ff; margin-bottom: 15px;">📱 Mobile Application Interface</h3>
+                        <div class="phone-gallery">
+                            <div class="phone-frame">
+                                <a href="media/iot1.jpg" target="_blank"><img src="media/iot1.jpg" alt="login screen"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot2.jpg" target="_blank"><img src="media/iot2.jpg" alt="dashboard screen"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot3.jpg" target="_blank"><img src="media/iot3.jpg" alt="pump control screen"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot4.jpg" target="_blank"><img src="media/iot4.jpg" alt="status monitoring"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot5.jpg" target="_blank"><img src="media/iot5.jpg" alt="history log"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot6.png" target="_blank"><img src="media/iot6.png" alt="history log"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot7.jpg" target="_blank"><img src="media/iot7.jpg" alt="history log"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/iot8.jpg" target="_blank"><img src="media/iot8.jpg" alt="history log"></a>
+                            </div>
+                        </div>
+                        <p class="caption">Mobile application interface for pump control, real-time status monitoring, and command history.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BMS PROJECT ==================== -->
+    <section class="project-details" id="pcb">
+        <div class="project-hero">
+            <h1>Battery Management System (BMS) Prototype</h1>
+            <p class="date">07/10/2025 - 15/12/2025</p>
+        </div>
+
+        <div class="project-overr">
+            <!-- Project Context & System Architecture -->
+            <div class="project-card">
+                <div class="project-text">
+                    <h2>Project Context & System Architecture</h2>
+                    <p>This project addresses the need for intelligent battery monitoring in electric vehicles by developing a Battery Management System (BMS) capable of ensuring safety, performance optimization, and real-time supervision.</p>
+                    <p>The system is built around an STM32 microcontroller acting as the central processing unit. It collects data from current, voltage, and temperature sensors to monitor battery health and operational conditions in real time.</p>
+                    <p>The STM32 communicates with the ESP8266 via I2C protocol. The ESP8266 transmits processed data to Firebase, enabling real-time access through a mobile application.</p>
+                </div>
+                <div class="project-image">
+                    <a href="media/pcb.jpeg" target="_blank">
+                        <img src="media/pcb.jpeg" alt="BMS prototype">
+                    </a>
+                    <p class="caption">BMS prototype hardware</p>
+                </div>
+            </div>
+
+            <!-- My Contribution - Full Width -->
+            <div class="full-width-card">
+                <h2>My Contribution</h2>
+                <div class="full-width-content">
+                    <div class="contribution-text">
+                        <p>I designed the embedded system architecture, implemented sensor data acquisition, and developed the communication pipeline between the STM32, ESP8266 Wi-Fi module, and Firebase cloud database. I also worked on integrating relay control for safe charging management.</p>
+                        <p>The system includes relay-based protection mechanisms to regulate charging cycles and prevent abnormal conditions such as overvoltage, undervoltage, and overheating, ensuring safe battery operation.</p>
+                    </div>
+                    <div class="image-grid-large">
+                        <div class="grid-item">
+                            <a href="media/ooverview.png" target="_blank">
+                                <img src="media/ooverview.png" alt="BMS prototype">
+                            </a>
+                            <p class="grid-caption">BMS prototype hardware</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/schematics.png" target="_blank">
+                                <img src="media/schematics.png" alt="Simulation">
+                            </a>
+                            <p class="grid-caption">Circuit schematic simulation</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/stm.png" target="_blank">
+                                <img src="media/stm.png" alt="Connecting stm">
+                            </a>
+                            <p class="grid-caption">Connecting STM32 to ESP32</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/bn.jpg" target="_blank">
+                                <img src="media/bn.jpg" alt="Schematic">
+                            </a>
+                            <p class="grid-caption">Circuit schematic</p>
+                        </div>
+                        <div class="grid-item">
+                            <a href="media/jh.png" target="_blank">
+                                <img src="media/jh.png" alt="PCB design">
+                            </a>
+                            <p class="grid-caption">PCB layout</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Outcome with Video + App Gallery -->
+            <div class="full-width-card">
+                <h2>Outcome & Mobile Application</h2>
+                <div class="full-width-content">
+                    <div class="project-video-gallery">
+                        <div class="video-card">
+                            <video class="demo-video" controls preload="metadata">
+                                <source src="media/vid.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="video-caption">🔋 BMS demonstration - Real-time monitoring and safety protection</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <div class="phone-gallery">
+                            <div class="phone-frame">
+                                <a href="media/bms1.jpg" target="_blank"><img src="media/bms1.jpg" alt="dashboard"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/bms2.jpg" target="_blank"><img src="media/bms2.jpg" alt="battery status"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/bms3.png" target="_blank"><img src="media/bms3.png" alt="sensor data"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/bms4.png" target="_blank"><img src="media/bms4.png" alt="alerts"></a>
+                            </div>
+                            <div class="phone-frame">
+                                <a href="media/bms5.jpg" target="_blank"><img src="media/bms5.jpg" alt="alerts"></a>
+                            </div>
+                        </div>
+                        <p class="caption">Mobile application showing real-time battery voltage, current, temperature, and charging control.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WASTE MANAGEMENT PROJECT ==================== -->
+    <section class="project-details" id="app">
+    
+    <!-- HERO -->
+    <div class="project-hero">
+        <h1>Smart Waste Management System</h1>
+        <p class="date">16/11/2025 - 26/04/2025</p>
+    </div>
+
+    <!-- PROJECT OVERR GRID -->
+    <div class="project-overr">
+        
+        <!-- PROJECT CONTEXT CARD -->
+        <div class="project-card">
+            <div class="project-text">
+                <h2>Project Context</h2>
+                <p>
+                    This project focused on the design of a smart waste management system aimed at improving waste collection efficiency through real-time monitoring of bin fill levels and location tracking.
+                </p>
+                <p>
+                    The system uses an ultrasonic sensor to continuously measure the fill level of the bin. A GPS module provides real-time location data, enabling optimized waste collection logistics based on both status and positioning of bins.
+                </p>
+            </div>
+            <div class="project-image">
+                <a href="media/oooverview.png" target="_blank">
+                    <img src="media/oooverview.png" alt="Smart waste management system overview">
+                </a>
+                <p class="caption">Complete smart waste management system with sensor integration</p>
+            </div>
+        </div>
+
+
+        <!-- MY CONTRIBUTION CARD - Full Width -->
+        <div class="full-width-card">
+            <h2>My Contribution</h2>
+            <div class="full-width-content">
+                <div class="contribution-text">
+                    <p>
+                        The system was built around an ESP8266 module that processes ultrasonic sensor data and GPS coordinates, then transmits them to the cloud for real-time monitoring and alerts. I developed the embedded-to-mobile communication pipeline using an ESP8266 module to transmit sensor data to a mobile application. I also contributed to the integration of real-time notifications and SMS alerts for critical fill-level updates.
+                    </p>
+                    <p>
+                        <strong>Data Processing & Communication:</strong> Sensor data from the ultrasonic and GPS modules was processed and transmitted in real time through the ESP8266. The system was designed to ensure continuous monitoring and reliable data delivery to the mobile application.
+                    </p>
+                </div>
+                
+                <!-- Work Images Grid -->
+                <div class="image-grid-large">
+                    <div class="grid-item">
+                        <a href="media/scheme.jpg" target="_blank">
+                            <img src="media/scheme.jpg" alt="Electronics schematic">
+                        </a>
+                        <p class="grid-caption">Electronics schematic</p>
+                    </div>
+
+                    <div class="grid-item">
+                        <a href="media/code.png" target="_blank">
+                            <img src="media/code.png" alt="Code snippet">
+                        </a>
+                        <p class="grid-caption">Snippet of the Android Studio code </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- OUTCOME CARD with Videos -->
+        <div class="full-width-card">
+            <h2>Outcome</h2>
+            <div class="full-width-content">
+                <div class="contribution-text">
+                    <p>
+                        The final system provides real-time visibility of waste levels and locations, enabling smarter and more efficient waste collection scheduling while improving user awareness through instant notifications.
+                    </p>
+                </div>
+                
+                <!-- Video Gallery -->
+                <div class="project-video-gallery">
+                    
+                    <!-- Portrait Video -->
+                    <div class="video-card">
+                        <video class="demo-video portrait-video" controls preload="metadata">
+                            <source src="media/appl_v.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                        <p class="video-caption">
+                            📱 Mobile app interface and notification demonstration
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- APP GALLERY CARD -->
+        <div class="project-card">
+            <h2>Mobile Application Interface</h2>
+            <div class="phone-gallery">
+                <div class="phone-frame">
+                    <a href="media/wm1.jpg" target="_blank">
+                        <img src="media/wm2.jpg" alt="dashboard screen">
+                    </a>
+                </div>
+                <div class="phone-frame">
+                    <a href="media/wm2.jpg" target="_blank">
+                        <img src="media/wm2.jpg" alt="bin status screen">
+                    </a>
+                </div>
+                <div class="phone-frame">
+                    <a href="media/wm3.jpg" target="_blank">
+                        <img src="media/wm3.jpg" alt="map view with bin locations">
+                    </a>
+                </div>
+                <div class="phone-frame">
+                    <a href="media/wm4.jpg" target="_blank">
+                        <img src="media/wm4.jpg" alt="fill level monitoring">
+                    </a>
+                </div>
+                <div class="phone-frame">
+                    <a href="media/wm5.jpg" target="_blank">
+                        <img src="media/wm5.jpg" alt="notification alerts">
+                    </a>
+                </div>
+                <div class="phone-frame">
+                    <a href="media/wm6.jpg" target="_blank">
+                        <img src="media/wm6.jpg" alt="history log">
+                    </a>
+                </div>
+            </div>
+            <p class="caption">
+                Mobile application showing real-time bin fill levels, GPS location tracking, and instant notification alerts for critical fill levels.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ==================== VFD PROJECT ==================== -->
+<section class="project-details" id="vfd">
+    
+    <!-- HERO -->
+    <div class="project-hero">
+        <h1>Industrial Process Optimization Using VFDs</h1>
+        <p class="date">01/07/2021 - 01/08/2021</p>
+    </div>
+
+    <!-- PROJECT OVERR GRID -->
+    <div class="project-overr">
+        
+        <!-- PROJECT CONTEXT & PROBLEM -->
+        <div class="project-card">
+            <div class="project-text">
+                <h2>Project Context & Problem Statement</h2>
+                <p>
+                    This project was conducted within an industrial chemical production environment (GCT), where motor-driven pumping systems were used to control fluid flow in acid production units.
+                </p>
+                <p>
+                    Traditional flow control relied on throttle valves, which introduced significant energy losses, high maintenance costs, and operational risks due to corrosion, clogging, and leakage in harsh chemical environments.
+                </p>
+            </div>
+            <div class="project-image">
+                <!-- Placeholder with icon or simple graphic -->
+                <div class="no-image-placeholder">
+                    <span>🏭</span>
+                </div>
+                <p class="caption">Industrial chemical production environment (GCT)</p>
+            </div>
+        </div>
+
+        <!-- TECHNICAL ANALYSIS & PROPOSED SOLUTION -->
+        <div class="project-card">
+            <div class="project-text">
+                <h2>Technical Analysis & Proposed Solution</h2>
+                <p>
+                    Valve-based flow control operates by restricting pipe cross-section, which leads to energy inefficiency and mechanical degradation over time. These limitations significantly reduce system reliability and increase operational costs.
+                </p>
+                <p>
+                    The proposed approach replaces traditional throttling valves with variable speed drives (VFDs) directly controlling pump motors. Flow regulation is achieved by adjusting pump speed rather than restricting flow, improving efficiency and system reliability.
+                </p>
+            </div>
+            <div class="project-image">
+                <div class="no-image-placeholder">
+                    <span>⚡📉➡️⚡📈</span>
+                </div>
+                <p class="caption">Valve control vs. VFD-based speed regulation</p>
+            </div>
+        </div>
+
+        <!-- MY CONTRIBUTION & OUTCOME combined -->
+        <div class="full-width-card">
+            <h2>My Contribution & Outcome</h2>
+            <div class="full-width-content">
+                <div class="contribution-text">
+                    <p>
+                        <strong>My Contribution:</strong> I participated in the system analysis and proposed the transition from valve-based control to speed-based regulation. I studied the industrial constraints, evaluated operational limitations, and contributed to the engineering justification of the VFD-based solution.
+                    </p>
+                    <p>
+                        <strong>Outcome:</strong> The proposed solution improved energy efficiency, reduced maintenance risks, and increased operational safety by minimizing exposure of critical components to corrosive environments.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+</body>
+</html>
